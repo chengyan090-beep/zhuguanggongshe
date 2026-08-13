@@ -1,8 +1,21 @@
-# 筑光公社官网
+# 筑光公社
 
 一个城市共创实验室的行动档案。
 
-访问地址：
+## 关于筑光公社
 
-https://chengyan090-beep.github.io/zhuguanggongshe/
-zhuguanggongshe web site
+筑光公社是一个城市共创实验室，致力于把城市的闲时空间、真实需求和恰好的人重新组织起来。从「一平米行动」、恰好俱乐部，到 AI 社区共创实验，我们持续记录每一次真实发生的小行动，让关系在真实的场景里发生、生长。
+
+主要实践：
+
+- **一平米行动**：用最小的空间与行动，发起城市里的真实连接
+- **恰好俱乐部**：上海青年深度关系交友俱乐部——先立体识人，而后心生欢喜
+- **AI 社区共创实验**：把真实需求、闲时资源与 AI 工具组合成可落地、可复盘的社区场景
+
+## 外部访问链接
+
+- 官网（GitHub Pages）：<https://chengyan090-beep.github.io/zhuguanggongshe/>
+- GitHub 仓库：<https://github.com/chengyan090-beep/zhuguanggongshe>
+- 微信公众号：筑光公社
+- 小红书：筑光公社
+- 微信：CCJustDo1
